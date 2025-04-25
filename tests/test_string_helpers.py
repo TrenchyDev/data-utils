@@ -4,4 +4,4 @@ def test_sanitize():
     assert sanitize("  Hello ") == "hello"
     assert sanitize("TEST") == "test"
 
-# updated: 60
+# updated: 78
