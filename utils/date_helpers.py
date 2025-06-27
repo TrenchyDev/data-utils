@@ -1,6 +1,7 @@
-from datetime import datetime
+from datetime import datetime, timezone
 
 def now_utc():
-    return datetime.utcnow()
+    return datetime.now(timezone.utc)
 
-# updated: 175
+def parse_iso(date_str):
+    return datetime.fromisoformat(date_str)
