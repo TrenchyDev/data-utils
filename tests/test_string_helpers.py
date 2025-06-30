@@ -1,7 +1,9 @@
-from utils.string_helpers import sanitize
+from utils.string_helpers import sanitize, truncate
 
 def test_sanitize():
     assert sanitize("  Hello ") == "hello"
     assert sanitize("TEST") == "test"
 
-# updated: 182
+def test_truncate():
+    assert truncate("short") == "short"
+    assert len(truncate("x" * 200)) == 100
