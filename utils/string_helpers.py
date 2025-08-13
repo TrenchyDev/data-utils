@@ -3,4 +3,7 @@ def sanitize(text):
         raise TypeError("Expected string")
     return text.strip().lower()
 
-# updated: 215
+def truncate(text, max_len=100):
+    if len(text) <= max_len:
+        return text
+    return text[:max_len - 3] + "..."
