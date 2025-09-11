@@ -1,2 +1,1 @@
-
-# updated: 249
+from .settings import DEBUG, LOG_LEVEL
