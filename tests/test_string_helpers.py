@@ -8,4 +8,4 @@ def test_truncate():
     assert truncate("short") == "short"
     assert len(truncate("x" * 200)) == 100
 
-# updated: 257
+# updated: 259
