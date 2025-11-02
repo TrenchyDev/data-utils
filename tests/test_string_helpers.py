@@ -1,4 +1,4 @@
-from utils.string_helpers import sanitize, truncate
+from utils.string_helpers import sanitize, truncate, slugify
 
 def test_sanitize():
     assert sanitize("  Hello ") == "hello"
@@ -8,4 +8,6 @@ def test_truncate():
     assert truncate("short") == "short"
     assert len(truncate("x" * 200)) == 100
 
-# updated: 296
+def test_slugify():
+    assert slugify("Hello World!") == "hello-world"
+    assert slugify("  Foo  Bar  ") == "foo-bar"
