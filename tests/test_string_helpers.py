@@ -11,3 +11,5 @@ def test_truncate():
 def test_slugify():
     assert slugify("Hello World!") == "hello-world"
     assert slugify("  Foo  Bar  ") == "foo-bar"
+
+# updated: 335
