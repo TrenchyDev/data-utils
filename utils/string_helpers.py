@@ -8,4 +8,4 @@ def truncate(text, max_len=100):
         return text
     return text[:max_len - 3] + "..."
 
-# updated: 330
+# updated: 344
