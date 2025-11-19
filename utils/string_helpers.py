@@ -8,4 +8,7 @@ def truncate(text, max_len=100):
         return text
     return text[:max_len - 3] + "..."
 
-# updated: 344
+def slugify(text):
+    import re
+    text = sanitize(text)
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
