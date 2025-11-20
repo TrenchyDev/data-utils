@@ -15,3 +15,5 @@ def format_relative(dt):
         return f"{diff.days}d ago"
     hours = diff.seconds // 3600
     return f"{hours}h ago"
+
+# updated: 347
