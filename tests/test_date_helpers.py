@@ -9,4 +9,4 @@ def test_parse_iso():
     assert dt.year == 2025
     assert dt.month == 1
 
-# updated: 363
+# updated: 366
