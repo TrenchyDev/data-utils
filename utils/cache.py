@@ -31,4 +31,4 @@ class SimpleCache:
         with self._lock:
             self._store.clear()
 
-# updated: 354
+# updated: 367
