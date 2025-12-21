@@ -13,4 +13,4 @@ def slugify(text):
     text = sanitize(text)
     return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
 
-# updated: 364
+# updated: 376
